@@ -1,0 +1,46 @@
+name: Beta bug report
+description: Report a reproducible issue with installation or either plugin.
+title: "[Beta bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Keep API credentials, private audio, and personal file paths out of this public report.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows edition, build and architecture
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: input
+    id: daw
+    attributes:
+      label: DAW and version, or FORGE standalone
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Installer version and plugin versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the plugin format, clean install or upgrade, and audio settings if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the visible error and how often it occurs.
+    validations:
+      required: true
