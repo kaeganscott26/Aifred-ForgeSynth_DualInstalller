@@ -2,15 +2,15 @@
 
 AIFRED is a mix-analysis effect with native loudness, spectrum and stereo measurements, A/B captures and reference comparisons. FORGE Synth is a four-oscillator wavetable instrument with modulation, effects, preset management and a Neural Sound Lab for creating single-cycle waves. With both plugins open, AIFRED can inspect and control a selected FORGE instance.
 
-**Public beta download pending.** The candidate targets AIFRED **4.0.0-alpha.7** and FORGE Synth **1.0.0**. A testable public installer and its checksum list will appear on the [Releases page](https://github.com/kaeganscott26/Aifred-ForgeSynth_DualInstalller/releases) when available.
+**[Download the Windows x64 beta](https://github.com/kaeganscott26/Aifred-ForgeSynth_DualInstalller/releases/tag/windows-dual-v1.0.0-beta.1)** for AIFRED **4.0.0-alpha.7** and FORGE Synth **1.0.0**. Download the installer, every numbered payload part, and the checksum file.
 
 ## Windows requirements
 
-The candidate declares Windows x64 build 19041 or later and uses a 64-bit DAW with VST3 support. Both plugins are VST3. FORGE also has a Windows standalone. Installation requires permission to approve the Windows prompt for protected locations. Minimum RAM, free disk space for installation and repair, and clean-machine compatibility for a public build are pending verification.
+Setup requires Windows x64 build 19041 or later. Use a 64-bit DAW with VST3 support. Both plugins are VST3. FORGE also has a Windows standalone. Installation requires permission to approve the Windows prompt for protected locations. Minimum RAM, free disk space for installation and repair, and the full clean-machine compatibility matrix are beta test targets.
 
 ## Get started
 
-1. Follow the [installation and checksum instructions](INSTALLATION.md) when the public package becomes available.
+1. Follow the [installation and checksum instructions](INSTALLATION.md).
 2. Rescan VST3 plugins in your DAW. Insert AIFRED as an effect on a track or bus and play audio. Open **Options → AI Services** to check local chat readiness.
 3. Add FORGE Synth as an instrument, choose a factory preset, and play MIDI or the on-screen keyboard. Open **Sound Design → Neural Lab** to explore optional wavetable generation.
 

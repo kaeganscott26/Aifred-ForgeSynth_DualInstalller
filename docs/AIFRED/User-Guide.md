@@ -34,7 +34,7 @@ The dashboard, Babylon, Classic and native views present the same measurement au
 
 Capture A, change the passage or production setting yourself, then capture B. Compare equivalent durations and the same analysis profile. Load a compatible reference to compare supplied reference measurements. A missing reference value is not a target; a mismatched profile or stale passage cannot justify an exact comparison. Capture and reference functions do not change your mix.
 
-**Listen to My Mix** can analyze recent RAM capture or a supported selected file using native offline measurements. Do not interpret that button as proof that a text model identified instruments or listened to separated tracks. Learned listening and stem separation are unavailable in this Windows package. Use native meters, captures and reference comparison.
+**Listen to My Mix** can analyze recent RAM capture or a supported selected file using native offline measurements. Do not interpret that button as proof that a text model identified instruments or listened to separated tracks. When a compatible audio capture is available, AudioPerception supplies four estimated stems. Separation can introduce leakage or artifacts. Use native meters, captures and reference comparison alongside listening.
 
 ## 4. Talk to AIFRED
 
@@ -98,7 +98,7 @@ Right-click a compatible control to enter an exact value, reset, or assign modul
 
 Native Load WT supports up to 64 successive 2,048-sample WAV/AIFF frames with A+B or separate A/B/C/D targets; frame position can be modulated. The AIFRED manual import path has its own single-cycle WAV limit. Do not assume every client exposes every native format. Save a `.forgepreset` and your project to retain embedded supported waveforms and routes.
 
-In **Neural Lab**, choose the model, click **Use model**, explore X/Y, Generate, Audition, then **Apply to FORGE**, choose the oscillator target, and Save Preset. Audition is a quiet independent 220 Hz preview, not the patch played through its full envelope, FX and MIDI. Use the deterministic generator or select a model you trained in Sound Lab. Verify the active selection before comparing.
+In **Neural Lab**, choose the model, click **Use model**, explore X/Y, Generate, Audition, then **Apply to FORGE**, choose the oscillator target, and Save Preset. Audition is a quiet independent 220 Hz preview, not the patch played through its full envelope, FX and MIDI. Choose the bundled Original Harmonics decoder, the deterministic generator, or a model you trained in Sound Lab. Verify the active selection before comparing.
 
 To train, import WAV/AIFF into a collection, inspect the proposed cycle/channel, preview, keep at least eight useful distinct cycles, then train and explicitly activate the validated result. Training reconstructs single-cycle waveforms, not song labels, full presets or MIDI. [Training walkthrough](../FORGE_SYNTH/Neural-Sound-Lab.md) covers defaults, checkpoints and cancellation.
 
@@ -118,7 +118,7 @@ Cloud provider requests use the account and settings you choose. Keep credential
 | Chat unavailable | AI Services host/Ollama rows, saved provider/model, Test Provider | Start the required row; allow cold inference time; Repair if verified program files are damaged |
 | FORGE not discovered | Live compatible instance, selected target, bridge | Refresh and inspect; resolve stale revision before edits |
 | Generated sound is a fuzzy sine | Active generator/model and imported-table mode; correct oscillator target | Audition other map points or a useful curated cycle; design envelope/modulation/FX separately |
-| Perception has no useful result | Current Windows learned-listening limitation | Use native meters/captures/reference comparison; do not install old workers |
+| Perception has no useful result | Playback, capture length, and AI Services status | Retry on a fresh capture or use native meters, captures and reference comparison |
 | Training cannot stop/start | Active job status, dataset and required cycle count | Finish/cancel using Neural Lab; keep checkpoints |
 | AI uses too much RAM | Active text model, training job, Sound Lab and other applications | Finish/cancel training and Stop unused owned services; do not delete models |
 | Action timed out | Original operation/request identifier | Recover its receipt, inspect actual state, avoid duplicate submission |

@@ -21,7 +21,7 @@ Use the [Windows suite installer](../../INSTALLATION.md). Open **Sound Design â†
 
 ## What training does
 
-Training reconstructs individual cycles and builds a two-dimensional map you can explore. Learn the behavior of your map by generating and auditioning several points. If you see a seam warning, listen for discontinuities and revisit your curated examples. Keep cycles consistently aligned when practical. Start from the deterministic generator or explicitly activate a trained model.
+Training reconstructs individual cycles and builds a two-dimensional map you can explore. Learn the behavior of your map by generating and auditioning several points. If you see a seam warning, listen for discontinuities and revisit your curated examples. Keep cycles consistently aligned when practical. Start with the bundled Original Harmonics decoder, switch to the deterministic generator, or explicitly activate a model you trained.
 
 ## Library and recovery
 
