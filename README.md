@@ -2,7 +2,7 @@
 
 AIFRED is a mix-analysis effect with native loudness, spectrum and stereo measurements, A/B captures and reference comparisons. FORGE Synth is a four-oscillator wavetable instrument with modulation, effects, preset management and a Neural Sound Lab for creating single-cycle waves. With both plugins open, AIFRED can inspect and control a selected FORGE instance.
 
-**[Download the Windows x64 beta](https://github.com/kaeganscott26/Aifred-ForgeSynth_DualInstalller/releases/tag/windows-dual-v1.0.0-beta.1)** for AIFRED **4.0.0-alpha.7** and FORGE Synth **1.0.0**. Download the installer, every numbered payload part, and the checksum file.
+**[Download the Windows x64 beta](https://github.com/kaeganscott26/Aifred-ForgeSynth_DualInstalller/releases/tag/windows-dual-v1.0.0-beta.2)** for AIFRED **4.0.0-alpha.7** and FORGE Synth **1.0.0**. Download the installer, every numbered payload part, and the checksum file.
 
 ## Windows requirements
 
